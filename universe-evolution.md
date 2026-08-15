@@ -1,217 +1,133 @@
- # First Approximation of the Theory / Первая аппроксимация теории
+## Evolution of the Universe / Эволюция Универсума
 
-> *This document records the current state of the investigation. It is not a finished theory, but the first approximation of a developing research program.*
->
-> *Этот документ фиксирует текущее состояние исследования. Он не является законченной теорией, а представляет собой первую аппроксимацию развивающейся исследовательской программы.*
-
----
-
-# Purpose / Цель
+### Stage 0 — Initial State / Начальное состояние
 
 **EN**
 
-The purpose of this project is not to reconstruct existing mathematics but to investigate how mathematical concepts may emerge from the smallest possible ontological foundation.
+The Universe contains only one primitive object:
 
-The project follows the principle of conceptual economy:
+- Segment.
 
-> **No concept is introduced before it becomes necessary.**
+At this stage the Universe can distinguish only:
 
-**RU**
+- Segment;
+- non-Segment.
 
-Цель проекта — не реконструкция существующей математики, а исследование того, как математические понятия могут возникать из минимально возможного онтологического основания.
-
-Проект следует принципу концептуальной экономии:
-
-> **Ни одно понятие не вводится раньше, чем оно становится необходимым.**
+No distinction between multiple Segments is possible.
 
 ---
 
-# Current Approximation / Текущая аппроксимация
-
-## The Universe / Универсум
-
-**EN**
-
-The Universe is the minimal ontological context in which mathematical objects may exist.
-
-At the current stage it is neither a geometric space, nor a set, nor a numerical domain.
-
-Its only purpose is to make the distinction
-
-- Segment
-- non-Segment
-
-possible.
-
 **RU**
 
-Универсум — это минимальный онтологический контекст, в котором могут существовать математические объекты.
+Универсум содержит только один первичный объект:
 
-На текущем этапе он не является ни геометрическим пространством, ни множеством, ни числовой областью.
+- Отрезок.
 
-Его единственная роль — обеспечить различение
+На этой стадии Универсум способен различать только:
 
-- Отрезок
+- Отрезок;
 - не-Отрезок.
 
+Различение нескольких Отрезков пока невозможно.
+
 ---
 
-## Primitive Object / Первичный объект
+### Stage 1 — The First Capability / Первая возможность
 
 **EN**
 
-The only primitive object is the **Segment**.
+The Demiurge introduces the possibility of creating new objects of the same ontological kind.
 
-The Segment is treated as an atomic entity.
+This is only a potential capability.
 
-It has no internal structure.
+No new objects have yet been created.
 
-No assumptions are made about:
-
-- points;
-- length;
-- coordinates;
-- numbers;
-- sets;
-- internal subdivision.
-
-At this stage, Segment and its intrinsic extension are regarded as the same primitive concept.
+---
 
 **RU**
 
-Единственным первичным объектом является **Отрезок**.
+Демиург вводит возможность создавать новые объекты того же онтологического типа.
 
-Отрезок рассматривается как атомарная сущность.
+Это лишь потенциальная возможность.
 
-Он не имеет внутренней структуры.
-
-На данном этапе не предполагаются:
-
-- точки;
-- длина;
-- координаты;
-- числа;
-- множества;
-- внутреннее деление.
-
-На текущей стадии Отрезок и его внутренняя протяжённость рассматриваются как одно и то же первичное понятие.
+Новые объекты ещё не существуют.
 
 ---
 
-## State / Состояние
+### Stage 2 — The Primordial Broth / Первичный бульон
 
 **EN**
 
-The Universe always exists in some state.
+The Universe reaches the first critical point.
 
-The state is considered more fundamental than its mathematical description.
+The possibility of multiple Segments now exists.
 
-Mathematics is expected to emerge as a language describing states and their evolution.
+However, the Universe is still unable to distinguish one Segment from another.
+
+The limitation is no longer the absence of objects.
+
+The limitation is the expressive capability of the Universe itself.
+
+The Demiurge must therefore extend the Universe before further evolution becomes possible.
+
+---
 
 **RU**
 
-Универсум всегда находится в некотором состоянии.
+Универсум достигает первой критической точки.
 
-Состояние считается более фундаментальным понятием, чем его математическое описание.
+Появляется возможность существования нескольких Отрезков.
 
-Предполагается, что математика возникает как язык описания состояний и их эволюции.
+Однако Универсум ещё не способен различать один Отрезок от другого.
 
----
+Ограничением становится уже не отсутствие объектов.
 
-## The Demiurge / Демиург
+Ограничением становятся собственные выразительные возможности Универсума.
 
-**EN**
-
-The Demiurge is an external constructive principle.
-
-It is not a part of the Universe.
-
-Its role is to extend the Universe according to the methodology of the project.
-
-The Demiurge introduces neither arbitrary objects nor arbitrary concepts.
-
-Every extension must be justified by the necessity of continuing the construction.
-
-**RU**
-
-Демиург — внешний конструктивный принцип.
-
-Он не является частью Универсума.
-
-Его задача — развивать Универсум в соответствии с методологией проекта.
-
-Демиург не вводит произвольные объекты или понятия.
-
-Каждое расширение должно быть оправдано необходимостью продолжения построения.
+Поэтому Демиург должен сначала расширить сам Универсум.
 
 ---
 
-## Research Method / Метод исследования
+### Stage 3 — The First Branch / Первое распутье
 
 **EN**
 
-The investigation proceeds incrementally.
+After the Universe becomes capable of distinguishing multiple primitive objects, several evolutionary paths become possible.
 
-Every newly introduced concept must satisfy two conditions:
+The choice is not arbitrary.
 
-1. It is necessary.
-2. It is constructively justified.
+It depends on the purpose of the construction.
 
-Philosophical questions are acknowledged but intentionally left outside the scope of the investigation.
+Possible directions include:
 
-The project studies the mathematical consequences of explicitly stated assumptions rather than attempting to justify those assumptions philosophically.
-
-**RU**
-
-Исследование развивается пошагово.
-
-Каждое новое понятие должно удовлетворять двум условиям:
-
-1. Оно необходимо.
-2. Оно конструктивно обосновано.
-
-Философские вопросы признаются, но сознательно выводятся за рамки исследования.
-
-Проект изучает математические следствия явно сформулированных исходных положений, не пытаясь философски обосновать сами эти положения.
-
----
-
-## Open Questions / Открытые вопросы
-
-**EN**
-
-The following concepts are intentionally postponed:
-
-- distinction between multiple objects;
-- relations;
-- measurement;
-- numbers;
-- geometry;
+- arithmetic (counting);
+- geometry (extension);
+- symbolic structures;
 - computation;
-- information.
+- physical modelling.
 
-They will be introduced only if the investigation cannot continue without them.
+The project does not assume any of these paths in advance.
 
-**RU**
-
-Следующие понятия сознательно отложены:
-
-- различение нескольких объектов;
-- отношения;
-- измерение;
-- числа;
-- геометрия;
-- вычисления;
-- информация.
-
-Они будут введены только в том случае, если дальнейшее исследование окажется невозможным без них.
+Their emergence is itself the subject of investigation.
 
 ---
 
-> **This document is intentionally incomplete.**
->
-> The theory is expected to evolve through successive approximations, each recording a deeper understanding of the mathematical structures emerging from the minimal ontology.
->
-> **Этот документ намеренно не является завершённым.**
->
-> Предполагается, что теория будет развиваться через последовательные аппроксимации, каждая из которых будет фиксировать более глубокое понимание математических структур, возникающих из минимальной онтологии.
+**RU**
+
+После того как Универсум получает возможность различать несколько первичных объектов, становятся возможны различные пути его дальнейшей эволюции.
+
+Этот выбор не является произвольным.
+
+Он определяется целью построения.
+
+Возможные направления:
+
+- арифметика (счёт);
+- геометрия (протяжённость);
+- символьные структуры;
+- вычисления;
+- моделирование физических процессов.
+
+Проект не предполагает заранее ни одного из этих путей.
+
+Само возникновение этих направлений является предметом исследования.
