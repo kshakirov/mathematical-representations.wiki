@@ -15,9 +15,9 @@ Examples: all numbers, all figures.
 For a given formal theory, theorem statement could be translated into concrete computational process (computation).
 Examples: 
 1. Goldbach conjecture
-  * Check all even numbers until conjecture refuted
+   * Check all even numbers until conjecture refuted
 2. Consistency of PA
- * Produce all theorems until "1=0" reached
+   * Produce all theorems until "1=0" reached
 
 For such a computation, there are two possible outcomes: either counter-example found or it never stops
 
