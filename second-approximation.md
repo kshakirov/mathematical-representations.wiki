@@ -46,12 +46,20 @@ The natural next step is to consider social life of our segments (relations betw
 
 # Discussion
 
-This way, a kind of strong point-free geometry is hopefully devised (a just society is created by Demiurge).  
+This way, a kind of strong point-free geometry is hopefully described (a just society is conceived by Demiurge).  
 It could resemble a proto-line or circle or some other intuitive object (e.g. Utopia by Sir Thomas More) and could be elaborated further to refine intuition.  
 Then the following questions could be subject to further investigation.
-1. Whether this geometry is consistent; does it actually exist/possible (Does society not allow everything, i.e. is it a society)?
+1. Whether this geometry is consistent; is it possible to exist (Does society not allow everything, i.e. is it a society)?
 2. Which theorems it provides (How diverse is society in its rules of conduct)?
 3. Are axioms complete (Does it allow to state desired rules)?
 4. Are axioms categorical (Does it allow to refute undesired rules)?
 5. Are axioms independent?
+
+There is another, process-oriented interpretation of this second approximation which is closer to the first approximation intention.  
+Demiurge deals with segments and no-segments (no-segments are absence of segments, i.e. empty places).  
+He starts with one segment only. Rules are defined like as above (or any enhanced/alternative way). Questions to consider:
+1. What could he build? (Existence aspect of the first approximation ontology)
+2. What should he build? (Necessity aspect of the first approximation ontology)
+
+Yet another, game-oriented interpretation is that Demiurge plays against Universe with the aim to build something meaningful (diverse society obliged by law).
 
