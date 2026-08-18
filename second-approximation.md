@@ -53,6 +53,7 @@ Then the following questions could be subject to further investigation.
 1. Whether this geometry is consistent; is it possible to exist (Does society not allow everything, i.e. is it a society)?
 2. Which theorems it provides (How diverse is society in its rules of conduct)? For example, could the following be proved:
     * For any two segments A and B, there exists segment C congruent to A, that either (C Part B) or (B Part C) or (B=C)
+    * For any two segments there exists common divisor (congruent segments can be obtained by transitive closure of halving, starting from both segments) 
 3. Are axioms complete (Does it allow to state desired rules)?
 4. Are axioms categorical (Does it allow to refute undesired rules)?
 5. Are axioms independent?
