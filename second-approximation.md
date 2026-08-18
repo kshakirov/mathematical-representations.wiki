@@ -51,7 +51,8 @@ This way, a kind of strong point-free geometry is hopefully described (a just so
 It could resemble a proto-line or circle or some other intuitive object (e.g. Utopia by Sir Thomas More) and could be elaborated further to refine intuition.  
 Then the following questions could be subject to further investigation.
 1. Whether this geometry is consistent; is it possible to exist (Does society not allow everything, i.e. is it a society)?
-2. Which theorems it provides (How diverse is society in its rules of conduct)?
+2. Which theorems it provides (How diverse is society in its rules of conduct)? For example, could the following be proved:
+    * For any two segments A and B, there exists segment C congruent to A, that either (C Part B) or (B Part C) or (B=C)
 3. Are axioms complete (Does it allow to state desired rules)?
 4. Are axioms categorical (Does it allow to refute undesired rules)?
 5. Are axioms independent?
