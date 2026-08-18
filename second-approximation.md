@@ -16,8 +16,8 @@ The natural next step is to consider social life of our segments (relations betw
    3. If A Part B and B Part A, then A = B ("=" is defined as Demiurge can distinguish segments)
    4. For any A and B there exists C, such that A Part C and B part C (consider Demiurge to be globalist)
 
-> (i - iii) provide for blobs of segments. For example, for blobs of concentric segments, different blobs being completely unrelated to each other (i.e. separate tribes). Or perhaps for some other forms of blobs as well. Anyway, those axioms are at the start of any society.  
-> Axiom iv is rather arbitrary. It states that there is only one tribe in Universe (prohibits separate tribes, segments are all in one tribe).    
+> Axioms (i - iii) provide for blobs of segments. For example, for blobs of concentric segments, different blobs being completely unrelated to each other (i.e. separate tribes). Or perhaps for some other forms of blobs as well. Anyway, those axioms are at the start of any society.  
+> Axiom (iv) is rather arbitrary. It states that there is only one tribe in Universe (prohibits separate tribes, segments are all in one tribe).    
 
 2. Membership (there are independent segments)
    1. If A consists of B and C, then B and C are parts of A
@@ -41,7 +41,8 @@ The natural next step is to consider social life of our segments (relations betw
 > (iv) states that segments can be divided in half (in two equal parts).  
 > (v) states that two equal adjacent segments form a new  segment.  
 > (vi) states (hopefully) that two segments are equal if they are connected by equal segment, i.e. this relation translates.  
-> (v-vi) aim is to provide a way to state equality of disparate (not adjacent) segments, i.e. to translations (move) of equal segment.
+> (v-vi) aim is to provide a way to tell equality (i.e. congruence) of disparate (not adjacent) segments. The way to establish congruence is to translate (move) original segment across universe to the target segment. Such a movement can be done by using congruent left/right segment (i.e. other halves of comprising segment). If two segments could be placed such way that they are halves of some other segment, they are congruent. If they just overlap after movement, we look for common divisor, and move by this smaller segment.  
+> In other words, segment can be moved by adjusting it with any other segment and chopping off spare part, step by step.  
 > This 3-rd group of axioms could pave a way to some measure.  
 
 # Discussion
