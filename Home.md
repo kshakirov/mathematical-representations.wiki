@@ -8,3 +8,5 @@ Welcome to the mathematical-representations wiki!
 [[Universe evolution| universe evolution]]
 
 [[Universe inhabitants| Universe inhabitants]]
+
+[[Theory 3d approximation| 3d approximation]]
